@@ -17,11 +17,18 @@ Make sure you have a C compiler (like GCC) installed on your system.
 2. Find Speed
 3. Find Time
 Enter choice: 1
+
 Enter speed (km/h): 60
+
 Enter time (hours): 2
+
 Distance = 120.00 km
+
 Enter fuel used (liters): 8
+
 Enter fuel price per liter: 109.50
+
 Mileage = 15.00 km/l
+
 Trip Fuel Cost = 876.00
    
